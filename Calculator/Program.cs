@@ -3,8 +3,7 @@
 int count = 0;
 while (true)
 {
-    Console.WriteLine("Введите число a (или q для выхода):");
-    string? inputA = Console.ReadLine();
+    string? inputA = ReadInput("Введите число a (или q для выхода): ");
     if (inputA?.ToLower() == "q")
     {
         break;
@@ -15,9 +14,7 @@ while (true)
         Console.WriteLine("Ошибка: первое значение не число");
         continue;
     }
-
-    Console.WriteLine("Введите число b (или q для выхода):");
-    string? inputB = Console.ReadLine();
+    string? inputB = ReadInput("Введите число b (или q для выхода): ");
     if (inputB?.ToLower() == "q")
     {
         break;
@@ -29,8 +26,8 @@ while (true)
         continue;
     }
 
-    Console.WriteLine("Введите операцию (+,-,*,/):");
-    string? operation = Console.ReadLine();
+
+    string? operation = ReadInput("Введите операцию (+,-,*,/):");
     if (TryCalculate(a, b, operation, out double result))
     {
         Console.WriteLine("Результат: " + result);
@@ -100,4 +97,10 @@ static double Multiply(double x, double y)
 static double Divide(double x, double y)
 {
     return x / y;
+}
+
+static string? ReadInput(string prompt)
+{
+    Console.Write(prompt);
+    return Console.ReadLine();
 }
