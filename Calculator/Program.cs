@@ -31,40 +31,66 @@ while (true)
 
     Console.WriteLine("Введите операцию (+,-,*,/):");
     string? operation = Console.ReadLine();
-    switch (operation)
+    if (TryCalculate(a, b, operation, out double result))
     {
-        case "+":
-            Console.WriteLine("Сумма: " + (a + b));
-            count++;
-            break;
-        case "-":
-            Console.WriteLine("Разность: " + (a - b));
-            count++;
-            break;
-        case "*":
-            Console.WriteLine("Умножение a*b: " + (a * b));
-            count++;
-            break;
-
-        case "/":
-
-            if (b == 0)
-
-            {
-                Console.WriteLine("Ошибка: делить на ноль нельзя.");
-            }
-            else
-            {
-                Console.WriteLine("Деление a/b: " + (a / b));
-                count++;
-            }
-
-            break;
-        default:
-
-            Console.WriteLine("Неизвестная операция");
-            break;
+        Console.WriteLine("Результат " + result);
+        count++;
+    }
+    else
+    {
+        Console.WriteLine("Ошибка: неизвестная операция или деление на 0");
     }
 }
 
-Console.WriteLine("Выполнено расчетов: " + count);
+Console.WriteLine("Выполнено расчётов: " + count);
+
+static bool TryCalculate(double x, double y, string? operation, out double result)
+{
+    switch (operation)
+    {
+        case "+":
+            result = Add(x, y);
+            return true;
+        case "-":
+            result = Subtract(x, y);
+            return true;
+        case "*":
+            result = Multiply(x, y);
+            return true;
+        case "/":
+
+            if (y == 0)
+
+            {
+                result = 0;
+                return false;
+            }
+
+            result = Divide(x, y);
+            return true;
+
+        default:
+            result = 0;
+            return false;
+    }
+
+    static double Add(double x, double y)
+    {
+        return x + y;
+    }
+
+    static double Subtract(double x, double y)
+    {
+        return x - y;
+    }
+
+    static double Multiply(double x, double y)
+    {
+        return x * y;
+    }
+
+    static double Divide(double x, double y)
+    {
+        return x / y;
+    }
+}
