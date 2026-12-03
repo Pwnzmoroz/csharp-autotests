@@ -1,5 +1,6 @@
 ﻿using System.Globalization;
 
+int count = 0;
 while (true)
 {
     Console.WriteLine("Введите число a (или q для выхода):");
@@ -34,12 +35,15 @@ while (true)
     {
         case "+":
             Console.WriteLine("Сумма: " + (a + b));
+            count++;
             break;
         case "-":
             Console.WriteLine("Разность: " + (a - b));
+            count++;
             break;
         case "*":
             Console.WriteLine("Умножение a*b: " + (a * b));
+            count++;
             break;
 
         case "/":
@@ -52,6 +56,7 @@ while (true)
             else
             {
                 Console.WriteLine("Деление a/b: " + (a / b));
+                count++;
             }
 
             break;
@@ -61,3 +66,5 @@ while (true)
             break;
     }
 }
+
+Console.WriteLine("Выполнено расчетов: " + count);
