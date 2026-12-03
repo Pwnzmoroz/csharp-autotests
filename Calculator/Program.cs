@@ -73,24 +73,24 @@ static bool TryCalculate(double x, double y, string? operation, out double resul
             result = 0;
             return false;
     }
+}
 
-    static double Add(double x, double y)
-    {
-        return x + y;
-    }
+static double Add(double x, double y)
+{
+    return x + y;
+}
 
-    static double Subtract(double x, double y)
-    {
-        return x - y;
-    }
+static double Subtract(double x, double y)
+{
+    return x - y;
+}
 
-    static double Multiply(double x, double y)
-    {
-        return x * y;
-    }
+static double Multiply(double x, double y)
+{
+    return x * y;
+}
 
-    static double Divide(double x, double y)
-    {
-        return x / y;
-    }
+static double Divide(double x, double y)
+{
+    return x / y;
 }
