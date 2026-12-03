@@ -33,12 +33,19 @@ while (true)
     string? operation = Console.ReadLine();
     if (TryCalculate(a, b, operation, out double result))
     {
-        Console.WriteLine("Результат " + result);
+        Console.WriteLine("Результат: " + result);
         count++;
     }
     else
     {
-        Console.WriteLine("Ошибка: неизвестная операция или деление на 0");
+        if (operation == "/" && b == 0)
+        {
+            Console.WriteLine("Ошибка: делить на 0 нельзя");
+        }
+        else
+        {
+            Console.WriteLine("Ошибка: неизвестная операция");
+        }
     }
 }
 
