@@ -101,4 +101,3 @@ static double Divide(double x, double y)
 {
     return x / y;
 }
-// тест
