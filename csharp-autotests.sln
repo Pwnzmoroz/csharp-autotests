@@ -5,6 +5,8 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calculator", "Calculator\Calculator.csproj", "{EAF5C812-D4C8-4CF4-9756-896C516F156F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestReport", "TestReport\TestReport.csproj", "{F159F36A-1547-41FE-ADE3-9ECC1982A60E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,18 @@ Global
 		{EAF5C812-D4C8-4CF4-9756-896C516F156F}.Release|x64.Build.0 = Release|Any CPU
 		{EAF5C812-D4C8-4CF4-9756-896C516F156F}.Release|x86.ActiveCfg = Release|Any CPU
 		{EAF5C812-D4C8-4CF4-9756-896C516F156F}.Release|x86.Build.0 = Release|Any CPU
+		{F159F36A-1547-41FE-ADE3-9ECC1982A60E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F159F36A-1547-41FE-ADE3-9ECC1982A60E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F159F36A-1547-41FE-ADE3-9ECC1982A60E}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{F159F36A-1547-41FE-ADE3-9ECC1982A60E}.Debug|x64.Build.0 = Debug|Any CPU
+		{F159F36A-1547-41FE-ADE3-9ECC1982A60E}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{F159F36A-1547-41FE-ADE3-9ECC1982A60E}.Debug|x86.Build.0 = Debug|Any CPU
+		{F159F36A-1547-41FE-ADE3-9ECC1982A60E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F159F36A-1547-41FE-ADE3-9ECC1982A60E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F159F36A-1547-41FE-ADE3-9ECC1982A60E}.Release|x64.ActiveCfg = Release|Any CPU
+		{F159F36A-1547-41FE-ADE3-9ECC1982A60E}.Release|x64.Build.0 = Release|Any CPU
+		{F159F36A-1547-41FE-ADE3-9ECC1982A60E}.Release|x86.ActiveCfg = Release|Any CPU
+		{F159F36A-1547-41FE-ADE3-9ECC1982A60E}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
